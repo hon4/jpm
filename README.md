@@ -2,7 +2,7 @@
 
 Current status: BETA / Expiremental
 
-### Repository dir structure (Will Change)
+### Repository dir structure (Will Probably Change)
 
 All .txt files must have unix LF newline and end with LF.
 - index.txt contains package names, 1 per line.
